@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun with JavaScript</title>
+</head>
+<body>
+  <h1>Fancify My Text</h1>
+
+
+  <fieldset>
+    <legend>Text</legend>
+    <textarea id="text-area" rows="4" cols="30"></textarea>
+  </fieldset>
+
+
+  <fieldset>
+    <legend>Fancify</legend>
+
+
+    <button id="bigger-button" onclick="makeBigger()">Bigger!</button>
+    <br><br>
+
+
+    <label>
+      <input type="radio" id="fancy" name="style" onchange="setFancy()">
+      FancyShmancy
+    </label>
+    <br>
+    <label>
+      <input type="radio" id="boring" name="style" onchange="setBoring()">
+      BoringBetty
+    </label>
+    <br><br>
+
+    <button onclick="moo()">Moo</button>
+  </fieldset>
+
+
+  <script src="fancifymytext.js"></script>
+</body>
+</html>
